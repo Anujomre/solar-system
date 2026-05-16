@@ -1,0 +1,262 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: url("https://imgs.search.brave.com/xqbvLLcWBKOpMcnRyq46Ba6UINCDmk6tY6iQya6OkUg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wMzgv/NTE2LzI0Ni9zbWFs/bC9iZWF1dGlmdWwt/bmlnaHQtc2t5LXdp/dGgtc3Rhci1iYWNr/Z3JvdW5kLWZyZWUt/cGhvdG8uanBn") no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 100vh;
+    width: 100%;
+    color: rgb(255, 255, 255);
+
+}
+
+#container{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%) ;
+}
+
+.line{
+    transform: translate(-50%,-50%);
+    border: 1px solid gray;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+     animation: rotate 5s linear infinite;
+    position: absolute;
+}
+
+#line8{
+
+    height: 250px;
+    width: 250px;
+    animation-duration: 2s;
+
+}
+
+#line7{
+    height: 350px;
+    width: 350px;
+      animation-duration: 4s;
+}
+
+#line6{
+    height: 450px;
+    width: 450px;
+      animation-duration: 6s;
+}
+
+#line5{
+    height: 550px;
+    width: 550px;
+      animation-duration: 8s;
+}
+
+#line4{
+    height: 650px;
+    width: 650px;
+      animation-duration: 10s;
+}
+
+#line3{
+    height: 750px;
+    width: 750px;
+      animation-duration: 12s;
+}
+
+#line2{
+    height: 850px;
+    width: 850px;
+      animation-duration: 13s;
+}
+
+#line1{
+    height: 950px;
+    width: 950px;
+      animation-duration: 14s;
+}
+
+.planet{
+    position: absolute;
+    top: 50%;
+    left: 100%;
+    transform: translate(-50%,-50%);
+}
+
+#sun{
+    position: absolute;
+    background: url("https://imgs.search.brave.com/3LT2fyKfDl7iiuTuPVOtTbGTyngCwkvql5reAhwpapg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzRiL2U3/LzI3LzRiZTcyNzdl/NmRkODQ2NzU1OWY0/NDQwMmFjOGYxMGMx/LmpwZw");
+    height: 100px;
+        background-size: cover;
+        background-position: center center;
+    width: 100px;
+    border-radius: 50%;
+        animation: rotate 5s linear infinite;
+
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+
+#mercury{
+    
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    background: url("https://th.bing.com/th/id/R.6f11665494e9798e7706b4d136357d19?rik=QA03qCYZ80xIOg&riu=http%3a%2f%2f1.bp.blogspot.com%2f-nhjmJf0pfvk%2fUjFgF-QhjMI%2fAAAAAAAAAmA%2fLxyzn-cvRtg%2fs1600%2fMercury-Planet-785x537.jpg&ehk=sUVXT%2fcnBhRnFoM8xrVy%2fObZTgzWViqItqsuEUS14Jc%3d&risl=&pid=ImgRaw&r=0");
+    background-size: cover;
+    background-position:center center;
+   
+   
+}
+
+@keyframes rotate{
+    from{
+       transform: translate(-50%, -50%) rotate(0deg);
+    }
+    to{
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+
+}
+
+#venus{
+   
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    background: url("https://tse4.mm.bing.net/th/id/OIP.S1Yre23n6SeVit0XU3Bb-AHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3");
+    background-size: cover;
+    background-position:center center;
+   
+   
+
+}
+
+#earth{
+    
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+   background: url("https://imgs.search.brave.com/_Fyx_dxyGNVDmxY_HNmlSJ4deWp8XuHVvh_q16Vd6ys/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMucGV4ZWxzLmNv/bS9waG90b3MvMzA1/OTYyNzQvcGV4ZWxz/LXBob3RvLTMwNTk2/Mjc0L2ZyZWUtcGhv/dG8tb2YtYmVhdXRp/ZnVsLXZpZXctb2Yt/ZWFydGgtZnJvbS1z/cGFjZS5qcGVnP2F1/dG89Y29tcHJlc3Mm/Y3M9dGlueXNyZ2Im/ZHByPTEmdz01MDA");
+    background-size: cover;
+    background-position:center center;
+    
+}
+
+#mars{
+   
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    background: url("https://imgs.search.brave.com/tPjooQTgSjd2ijcWx6_DXX3MMbARfxdiUsgBI_cp0Go/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzAyLzE1LzAzLzI0/LzM2MF9GXzIxNTAz/MjQ5OV9Qd0ZvRHha/eDFIZmdZTDNzcFhQ/ZzRwYmVDbFd1V2Z6/bC5qcGc");
+    background-size: cover;
+    background-position:center center;
+   
+   
+}
+
+#jupiter{
+
+    
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    background: url("https://imgs.search.brave.com/laOSGRb3gCkYIedB-UOdQCYAfMX4X9tDEsax6z78RJQ/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/cHJlbWl1bS12ZWN0/b3Ivc3BhY2UtcGxh/bmV0LWp1cGl0ZXIt/c3VyZmFjZS1jb3Nt/aWMtc3BoZXJlLWFz/dHJvbm9teS1zY2ll/bmNlLWdhbGF4eS1l/eHBsb3JhdGlvbi11/bml2ZXJzaXR5LWRp/c2NvdmVyeS1wbGFu/ZXRhcnktdmlldy1m/cm9tLXNhdGVsbGl0/ZS1zb2xhci1zeXN0/ZW0tZXhwbG9yZS12/ZWN0b3ItZWR1Y2F0/aW9uLXBvc3Rlcl80/NDAxMjgtMzgxMS5q/cGc_c2VtdD1haXNf/aHlicmlkJnc9NzQw/JnE9ODA");
+    background-size: cover;
+    background-position:center center;
+   
+}
+
+#saturn{
+   
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    background: url("https://imgs.search.brave.com/2DqSXtPDJY0_8qp49DkGZzjzVarqRRIlzAA5mwT6TTY/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zY2ll/bmNlLm5hc2EuZ292/L3dwLWNvbnRlbnQv/dXBsb2Fkcy8yMDIz/LzA2L3NhdHVybi1y/aW5ncy1odWJibGUu/cG5nP3c9MTAyNA");
+    background-size: cover;
+    background-position:center center;
+   
+  
+}
+
+#uranus{
+    
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    background: url("https://imgs.search.brave.com/m9OMhVVEfgnekvwDlaUCH7mx_mhI8DckoqvWjbYOqEc/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzAyLzA5Lzg3LzUz/LzM2MF9GXzIwOTg3/NTMzMl9nQWVqbFpN/b0dORjM5a0xrVk41/WXdKUEplSTF5c05G/UC5qcGc");
+    background-size: cover;
+    background-position:center center;
+    
+ 
+}
+
+#neptune{
+ 
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    background: url("https://imgs.search.brave.com/iQv5on0ARKoAWCOerTMHuElBTXyrqWMkf3XYsNmwqbA/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMtYXNzZXRzLm5h/c2EuZ292L2ltYWdl/L1BJQTAwMDUxL1BJ/QTAwMDUxfm9yaWcu/anBnP3c9NjUwJmg9/NjUwJmZpdD1jbGlw/JmNyb3A9ZmFjZXMs/Zm9jYWxwb2ludA");
+    background-size: cover;
+    background-position:center center;
+  
+}
+
+.name{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    animation: rotate-reverse 5s linear infinite;
+
+}
+
+@keyframes rotate-reverse{
+    from{
+       transform: translate(-50%,-50%) rotate(360deg);
+       
+    }
+    to{
+       transform: translate(-50%,-50%) rotate(0deg);
+    }
+}
+ #mercury .name{
+      animation-duration: 2s;
+ }
+
+ #venus .name{
+    animation-duration: 4s;
+ }
+
+ #earth .name{
+    animation-duration: 6s;
+ }
+
+  #mars .name{
+    animation-duration: 8s;
+ }
+
+  #jupiter .name{
+    animation-duration: 10s;
+ }
+
+  #saturn .name{
+    animation-duration: 12s;
+ }
+
+  #uranus .name{
+    animation-duration: 13s;
+ }
+
+  #neptune .name{
+    animation-duration: 14s;
+ }
+
+
